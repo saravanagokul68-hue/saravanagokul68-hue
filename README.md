@@ -20,15 +20,15 @@
 
 <p align="center">
   <a href="https://github.com/saravanagokul68-hue">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://saravanagokul68-hue.github.io/gokul-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saravanagokul68-hue&label=PROFILE%20VIEWS&color=6366f1&style=flat-square" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=saravanagokul68-hue&label=PROFILE%20VIEWS&color=EF93C4&style=flat-square" alt="Profile views">
 </p>
 
 ---
@@ -85,7 +85,7 @@ A Django-powered event management application featuring user accounts, event man
 
 <p>
   <a href="https://github.com/saravanagokul68-hue/NOVA2026">
-    <img src="https://img.shields.io/badge/EXPLORE_PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/EXPLORE_PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore NOVA2026">
   </a>
 </p>
 
@@ -112,10 +112,10 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
 
 <p>
   <a href="https://github.com/saravanagokul68-hue/gokul-portfolio">
-    <img src="https://img.shields.io/badge/VIEW_PORTFOLIO_REPO-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/VIEW_PORTFOLIO_REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio repository">
   </a>
   <a href="https://saravanagokul68-hue.github.io/gokul-portfolio/">
-    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live portfolio">
   </a>
 </p>
 
@@ -137,14 +137,25 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
 ## ✦ CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saravanagokul68-hue&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph">
+  <img
+    src="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/activity/activity-graph.svg"
+    width="100%"
+    alt="GitHub Activity Graph"
+  >
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake.svg" width="100%" alt="Pink GitHub Contribution Snake">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagok68-hue/output/github-contribution-grid-snake.svg">
+    <img
+      src="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagok68-hue/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="Pink GitHub Contribution Snake">
   </picture>
 </p>
 
@@ -179,10 +190,10 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
 
 <p align="center">
   <a href="https://github.com/saravanagokul68-hue">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://saravanagokul68-hue.github.io/gokul-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
