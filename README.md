@@ -1,4 +1,3 @@
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
@@ -124,17 +123,31 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
 ## ✦ GITHUB STATISTICS
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=saravanagokul68-hue&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Statistics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saravanagokul68-hue&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages">
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=saravanagokul68-hue&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
+    alt="GitHub Statistics"
+  >
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=saravanagokul68-hue&layout=compact&hide_border=true&theme=transparent"
+    alt="Most Used Languages"
+  >
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=saravanagokul68-hue&theme=transparent&hide_border=true" alt="GitHub Contribution Streak">
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=saravanagokul68-hue&theme=transparent&hide_border=true"
+    alt="GitHub Contribution Streak"
+  >
 </p>
 
 ---
 
 ## ✦ CONTRIBUTION ACTIVITY
+
+### 📊 GITHUB ACTIVITY GRAPH
 
 <p align="center">
   <img
@@ -144,18 +157,23 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
   >
 </p>
 
+### 🐍 PINK CONTRIBUTION SNAKE
+
 <p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake-dark.svg">
+      srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake-dark.svg"
+    >
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagok68-hue/output/github-contribution-grid-snake.svg">
+      srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake.svg"
+    >
     <img
-      src="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagok68-hue/output/github-contribution-grid-snake.svg"
+      src="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake.svg"
       width="100%"
-      alt="Pink GitHub Contribution Snake">
+      alt="Pink GitHub Contribution Snake"
+    >
   </picture>
 </p>
 
