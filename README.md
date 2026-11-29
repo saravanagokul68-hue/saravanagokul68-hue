@@ -140,6 +140,14 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=saravanagokul68-hue&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/saravanagokul68-hue/saravanagokul68-hue/output/github-contribution-grid-snake.svg" width="100%" alt="Pink GitHub Contribution Snake">
+  </picture>
+</p>
+
 ---
 
 ## ✦ CURRENTLY LEARNING
