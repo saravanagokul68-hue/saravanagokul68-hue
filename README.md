@@ -145,6 +145,8 @@ An interactive personal portfolio showcasing my developer identity, skills, proj
 
 ---
 
+---
+
 ## ✦ CONTRIBUTION ACTIVITY
 
 ### 📊 GITHUB ACTIVITY GRAPH
